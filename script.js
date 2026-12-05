@@ -80,4 +80,23 @@
     update();
     start();
   });
+
+  const contactForm = document.querySelector('#contact-form');
+  if (contactForm) {
+    const message = contactForm.querySelector('#guest-message');
+    const count = contactForm.querySelector('#message-count');
+    if (message && count) {
+      const updateCount = () => { count.textContent = `${message.value.length} / 1000`; };
+      message.addEventListener('input', updateCount);
+      updateCount();
+    }
+    contactForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!contactForm.reportValidity()) return;
+      const data = new FormData(contactForm);
+      const subject = `${data.get('subject')} — ${data.get('name')}`;
+      const body = `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`;
+      window.location.href = `mailto:noraimanhakimi15@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  }
 })();
