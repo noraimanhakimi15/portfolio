@@ -23,7 +23,7 @@
         card.hidden = !show;
         if (show) visible += 1;
       });
-      if (status) status.textContent = `Showing ${visible} ${visible === 1 ? 'highlight' : 'highlights'}.`;
+      if (status) status.textContent = `Showing ${visible} ${visible === 1 ? 'project' : 'projects'}.`;
     }));
   }
 

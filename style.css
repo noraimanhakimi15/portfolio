@@ -27,3 +27,18 @@ body{overflow-x:clip}
 
 .brand-photo{width:36px;height:36px;flex:0 0 36px;display:block;object-fit:cover;object-position:center 25%;border:1px solid rgba(19,42,53,.12);border-radius:11px;background:#e9e7df}.hero-photo-card{display:block;padding:0;background:var(--ink);border-radius:44% 44% 30px 30px}.hero-photo-card:before,.hero-photo-card:after{display:none}.hero-photo-card img{display:block;position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 28%;border-radius:inherit}.about-photo{display:block;width:100%;aspect-ratio:4/3;margin:0 0 20px;border-radius:15px;object-fit:cover;object-position:center 28%}.about-aside{align-self:start}.hobby-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-links{display:grid;gap:10px}.contact-link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 15px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);font-size:14px;overflow-wrap:anywhere}.contact-link:hover{border-color:#9cb5ac;background:#f5f8f4}.contact-link span{color:var(--teal-dark);font-size:12px;font-weight:700;white-space:nowrap}
 @media(max-width:560px){.hobby-grid{grid-template-columns:1fr}}
+
+.video-link{display:inline-block;margin-top:10px;font-size:14px}
+
+.project-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:7px}.project-actions .btn{font-size:12px;padding:9px 13px}.project-grid{align-items:stretch}.project-photo{height:180px;padding:0}.project-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.project-photo:before,.project-photo:after{z-index:1}.project-photo span{z-index:2;padding:8px 12px;border-radius:99px;background:rgba(19,42,53,.82);color:white}.project-status{font-size:11px}.qualities-gallery{padding:14px 0 60px}.quality-photo-card{padding:0;overflow:hidden}.quality-photo-card img{display:block;width:100%;height:220px;object-fit:cover}.quality-photo-card>div{padding:20px}.quality-photo-card h2{font-size:23px;margin:13px 0 8px}.quality-photo-card p{font-size:14px;margin:0}.contact-cta{display:flex;align-items:center;justify-content:space-between;gap:20px}.contact-cta .callout{flex:1}
+@media(max-width:720px){.contact-cta{align-items:stretch;flex-direction:column}}
+
+/* Project thumbnails show the supplied artwork cleanly, without title overlays. */
+.project-photo:before,.project-photo:after{display:none}
+.project-photo-contain{background:#151515}
+.project-photo-contain img{object-fit:contain}
+.canva-project-art{background:#f0eee9}
+.project-flow{gap:9px;padding:14px;background:linear-gradient(135deg,#102832,#197d72);font:600 10px var(--mono)}
+.project-flow:before,.project-flow:after{display:none}
+.project-flow .flow-step{z-index:1;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:rgba(255,255,255,.1);padding:10px 8px;text-align:center;font-size:clamp(8px,1vw,11px);line-height:1.35}
+.project-flow .flow-arrow{z-index:1;color:#edbb61;font-size:17px}
